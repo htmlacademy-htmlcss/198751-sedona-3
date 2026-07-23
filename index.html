@@ -1,12 +1,313 @@
 <!DOCTYPE html>
 <html lang="ru">
+
   <head>
     <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>HTML Academy: Седона</title>
+    <link rel="stylesheet" href="./styles/styles.css">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="icon" href="images/favicon.png" type="image/png">
   </head>
+
   <body>
 
-    <p>Репозиторий создан для обучения на профессиональном онлайн‑курсе «<a href="https://htmlacademy.ru/intensive/htmlcss">HTML и CSS. Профессиональная вёрстка сайтов</a>».</p>
+    <div class="container">
+      <!-- шапка -->
+      <header class="header" data-test="header">
+        <a class="logo" href="index.html" aria-current="page">
+          <img class="logo__images" src="./images/logo.svg" alt="Седона" title="Седона" width="140" height="70">
+        </a>
+
+        <nav class="nav">
+          <ul class="nav__list">
+            <li>
+              <a class="nav__link" href="index.html" aria-current="page">Главная</a>
+            </li>
+            <li>
+              <a class="nav__link" href="#">О Седоне</a>
+            </li>
+            <li>
+              <a class="nav__link" href="catalog.html">Гостиницы</a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="header__links">
+          <a class="header__links-icon header__links-icon--search" href="#">
+            <span class="visually-hidden">Поиск</span>
+          </a>
+          <a class="header__links-icon header__links-icon--heart" href="#">
+            <span class="visually-hidden">Избранное</span>
+            <span class="header__links-number">12</span>
+          </a>
+        </div>
+
+        <div class="header__buttons">
+          <a class="button header__button" href="#">Хочу сюда!</a>
+        </div>
+      </header>
+
+      <!-- контент -->
+      <main data-test="main">
+        <!-- баннер / header -->
+        <header class="header-index" data-test="hero">
+          <h1 class="visually-hidden">Седона</h1>
+          <img class="header-index__images" src="./images/welcome.svg" alt="Welcome to the magnificent Sedona, because the Grand Canyon really sucks!" width="458" height="352">
+        </header>
+
+        <!-- преимущества -->
+        <section class="advantages" data-test="advantages">
+          <hgroup class="advantages__section-header section-header">
+            <h2 class="visually-hidden">Преимущества</h2>
+            <p class="advantages__hgroup-title title title--medium">
+              Седона — небольшой городок в Аризоне,
+              <span class="block">заслуживающий большего!</span>
+            </p>
+            <p class="subtitle">Рассмотрим причины, по которым Седона круче, чем Гранд-Каньон!</p>
+          </hgroup>
+
+          <ul class="advantages__list advantages__list--photo">
+            <li class="advantages__item advantages__item--photo">
+              <div class="advantages__card">
+                <h3 class="advantages__title title title--small title--line">
+                  Настоящий
+                  <span class="block">городок</span>
+                </h3>
+                <p class="advantages__subtitle">Седона — не аттракцион для туристов, там течёт своя жизнь</p>
+              </div>
+
+              <img class="advantages__image" src="./images/advantages-city.jpg" alt="Здание с зелёными стенами и террасой, украшенное флагами. Видны горы на заднем плане. Есть деревья и цветы" width="800" height="385">
+            </li>
+            <li class="advantages__item">
+              <div class="advantages__card">
+                <h3 class="advantages__title title title--small title--line">
+                  Небольшая
+                  <span class="block">площадь</span>
+                </h3>
+                <p class="advantages__subtitle">Все достопримечательности находятся очень близко</p>
+              </div>
+            </li>
+            <li class="advantages__item">
+              <div class="advantages__card">
+                <h3 class="advantages__title title title--small title--line">
+                  Красивая
+                  <span class="block">дорога</span>
+                </h3>
+                <p class="advantages__subtitle">Ехать в Седону из Лас-Вегаса совсем не скучно</p>
+              </div>
+            </li>
+            <li class="advantages__item">
+              <div class="advantages__card">
+                <h3 class="advantages__title title title--small title--line">
+                  Мало
+                  <span class="block">туристов</span>
+                </h3>
+                <p class="advantages__subtitle">Большинство едет в Гранд Каньон и толпится там</p>
+              </div>
+            </li>
+            <li class="advantages__item advantages__item--photo">
+              <img class="advantages__image" src="./images/advantages-bridge.jpg" alt="Скалистый пейзаж с красными горами и утёсами. Видны зелёные деревья и кустарники. Вдали — горы и небо." width="800" height="385">
+              <div class="advantages__card">
+                <h3 class="advantages__title title title--small title--line">
+                  Там есть
+                  <span class="block">мост дьявола</span>
+                </h3>
+                <p class="advantages__subtitle">Да, по нему можно пройти! Если вы осмелитесь, разумеется</p>
+              </div>
+            </li>
+          </ul>
+        </section>
+
+        <!-- сервис -->
+        <section class="advantages services">
+          <hgroup class="section-header">
+            <h2 class="visually-hidden">Сервис</h2>
+            <p class="services__title title title--medium">
+              Приезжайте в Седону отдохнуть
+              <span class="block">в комфорте и уюте!</span>
+            </p>
+            <p class="subtitle">Опытный персонал и качественное обслуживание!</p>
+          </hgroup>
+
+          <ul class="advantages__list">
+            <li class="advantages__item">
+              <div class="advantages__card advantages__card-icon advantages__card-icon--home">
+                <h3 class="advantages__title title title--small">Жильё</h3>
+                <p class="advantages__subtitle">
+                  Рекомендуем пожить
+                  <span class="block">в&nbsp;настоящем мотеле,</span>
+                  всё как в&nbsp;кино!
+                </p>
+              </div>
+            </li>
+            <li class="advantages__item">
+              <div class="advantages__card advantages__card-icon advantages__card-icon--food">
+                <h3 class="advantages__title title title--small">Еда</h3>
+                <p class="advantages__subtitle">
+                  Всегда заказывайте
+                  <span class="block">топовый фирменный бургер,</span>
+                  вы&nbsp;не&nbsp;разочаруетесь!
+                </p>
+              </div>
+            </li>
+            <li class="advantages__item">
+              <div class="advantages__card advantages__card-icon advantages__card-icon--gift">
+                <h3 class="advantages__title title title--small">Сувениры</h3>
+                <p class="advantages__subtitle">
+                  Не&nbsp;только китайского,
+                  <span class="block">но&nbsp;и&nbsp;настоящего местного</span>
+                  производства!
+                </p>
+              </div>
+            </li>
+          </ul>
+        </section>
+
+        <!-- кнопка на поиск -->
+        <section class="search" data-test="search">
+          <hgroup class="search__section-header section-header">
+            <h2 class="visually-hidden">Поиск гостиницы в Седоне</h2>
+            <p class="title title--medium">Заинтересовались?</p>
+            <p class="subtitle">
+              Укажите предполагаемые даты поездки,
+              <span class="block">и мы покажем вам лучшие предложения гостиниц в Седоне</span>
+            </p>
+          </hgroup>
+
+          <!-- Кнопка открывает модальное окно. Есть простой скрипт -->
+          <button class="search__button button js-modal-open" type="button">Поиск гостиницы в седоне</button>
+        </section>
+      </main>
+
+      <!-- подвал -->
+      <footer class="footer" data-test="footer">
+        <!-- рассылка -->
+        <article class="subscribe subscribe--index" data-test="subscribe">
+
+          <hgroup class="subscribe__section-header section-header">
+            <h2 class="title title--medium">Подпишитесь на рассылку</h2>
+            <p class="subtitle">
+              Только полезная информация и никакого спама,
+              <span class="block">честное бойскаутское!</span>
+            </p>
+          </hgroup>
+
+          <form class="subscribe__form form" action="https://echo.htmlacademy.ru/" method="post">
+            <label for="email" class="visually-hidden">Ваш e-mail</label>
+            <input class="subscribe__input form__input" type="email" placeholder="Ваш e-mail" name="email" id="email" required>
+            <button class="subscribe__button button button--secondary" type="submit">Подписаться</button>
+          </form>
+        </article>
+
+        <div class="footer__grid">
+          <!-- социальные сети -->
+          <section>
+            <h2 class="visually-hidden">Социальные сети</h2>
+
+            <ul class="social-list">
+              <li>
+                <a class="social-list__icon social-list__icon--vk" href="https://vk.com/htmlacademy">
+                  <span class="visually-hidden">Вконтакте</span>
+                </a>
+              </li>
+              <li>
+                <a class="social-list__icon social-list__icon--telegram" href="https://t.me/htmlacademy">
+                  <span class="visually-hidden">Телеграм</span>
+                </a>
+              </li>
+              <li>
+                <a class="social-list__icon social-list__icon--youtube" href="https://www.youtube.com/user/htmlacademyru">
+                  <span class="visually-hidden">ЮТуб</span>
+                </a>
+              </li>
+            </ul>
+          </section>
+
+          <!-- контакты -->
+          <section class="footer__contacts">
+            <h2 class="visually-hidden">Контакты</h2>
+
+            <a class="footer__contacts-phone" href="tel:+78128121212">+7 (812) 812-12-12</a>
+          </section>
+
+          <!-- партнёры -->
+          <section class="footer__partners">
+            <h2 class="visually-hidden">Партнёры</h2>
+
+            <a class="footer__partners-link footer__partners-link--htmlacademy" href="https://htmlacademy.ru/intensive/htmlcss">
+              <svg class="footer__partners-link-icon" role="img" aria-label="HTML Academy" width="115" height="33" viewBox="0 0 115 33" xmlns="http://www.w3.org/2000/svg"><g clip-path="url(#a)"><path d="M0 12.9v2.6h2.5v-2.6h-2.5Zm11.6-8.4c-1.6 0-2.8.7-3.6 1.7h-.1v-6.2h-2v15.5h2v-5.3c0-2.1 1.3-3.6 3.3-3.6 1.8 0 2.9 1.4 2.9 3.2v5.7h2v-6.1c.1-3-1.8-4.9-4.5-4.9Zm15 .3h-4.8v-3.7h-2v3.8h-1.9v2h1.9v6c0 1.7 1 2.7 2.7 2.7h4.1v-2h-3.7c-.7 0-1.1-.4-1.1-1.1v-5.7h4.8v-2Zm14.5-.2c-1.6 0-2.9.8-3.5 2.1h-.1c-.6-1.2-1.8-2.1-3.4-2.1-1.4 0-2.5.8-3.1 1.8h-.1v-1.6h-1.9v10.6h2v-5.4c0-2 1-3.5 2.6-3.5 1.5 0 2.4 1 2.4 2.6v6.3h2v-5.6c0-2.4 1.4-3.3 2.6-3.3 1.5 0 2.4 1 2.4 2.6v6.3h2v-6.5c.1-2.5-1.4-4.3-3.9-4.3Zm6.7 8.1c0 1.7 1 2.7 2.8 2.7h2v-2h-1.7c-.7 0-1.1-.4-1.1-1.1v-12.3h-2v12.7Zm-18.9 7c-.9-1.1-2.2-1.8-3.9-1.8-3.1 0-5.4 2.3-5.4 5.6s2.3 5.6 5.4 5.6c1.8 0 3-.8 3.8-1.9h.1v1.6h2v-10.6h-2v1.5Zm-3.6 7.4c-2.2 0-3.6-1.6-3.6-3.6s1.4-3.6 3.6-3.6 3.6 1.6 3.6 3.6c0 1.9-1.4 3.6-3.6 3.6Zm18.9-5.1c-.5-2.4-2.6-4.1-5.4-4.1a5.4 5.4 0 0 0-5.6 5.6c0 3.1 2.2 5.6 5.6 5.6 2.8 0 4.9-1.8 5.4-4.2h-2.1a3.4 3.4 0 0 1-3.3 2.3c-2.2 0-3.6-1.6-3.6-3.6s1.4-3.6 3.6-3.6c1.6 0 2.8 1 3.3 2.2h2.1v-.2Zm10.9-2.3c-.9-1.1-2.2-1.8-3.9-1.8-3.1 0-5.4 2.3-5.4 5.6s2.3 5.6 5.4 5.6c1.8 0 3-.8 3.8-1.9h.1v1.6h2v-10.6h-2v1.5Zm-3.6 7.4c-2.2 0-3.6-1.6-3.6-3.6s1.4-3.6 3.6-3.6 3.6 1.6 3.6 3.6c0 1.9-1.5 3.6-3.6 3.6Zm17.2-7.3c-.9-1.1-2.2-1.9-3.9-1.9-3.1 0-5.4 2.3-5.4 5.6s2.2 5.6 5.4 5.6c1.7 0 3-.8 3.8-1.8h.1v1.5h2v-15.4h-2v6.4Zm-3.6 7.3c-2.2 0-3.6-1.6-3.6-3.6s1.4-3.6 3.6-3.6 3.6 1.6 3.6 3.6c-.1 2-1.5 3.6-3.6 3.6Zm13.2-9.2c-3.3 0-5.5 2.5-5.5 5.6 0 3 2.1 5.6 5.5 5.6 2.5 0 4.5-1.3 5.2-3.6h-2.1c-.5 1-1.6 1.6-3 1.6-1.9 0-3.3-1.3-3.4-2.9h8.8c.2-3.6-2-6.3-5.5-6.3Zm0 1.9c1.7 0 3 1 3.3 2.6h-6.5c.3-1.5 1.5-2.6 3.2-2.6Zm19.9-1.9c-1.6 0-2.9.8-3.6 2h-.1c-.6-1.2-1.8-2-3.4-2-1.4 0-2.5.7-3.1 1.8v-1.5h-1.9v10.6h2v-5.4c0-2 1-3.4 2.6-3.5 1.5 0 2.4 1 2.4 2.6v6.3h2v-5.6c0-2.4 1.4-3.3 2.6-3.3 1.5 0 2.4 1 2.4 2.6v6.3h2v-6.5c.1-2.6-1.4-4.4-3.9-4.4Zm11.2 9.1-3.6-8.9h-2.2l4.8 11.6c-.3.9-.7 1.2-1.7 1.2h-2.5v2h2.5c1.8 0 2.8-.8 3.5-2.6l4.7-12.2h-2.1l-3.4 8.9Z" /></g><defs><clipPath id="a"><path fill="#fff" d="M0 0h115v33h-115z" /></clipPath></defs></svg>
+            </a>
+          </section>
+        </div>
+      </footer>
+    </div>
+
+    <!-- модальное окно -->
+    <div class="modal">
+      <div class="modal__window">
+
+        <header class="modal__header">
+          <h2 class="modal__title title title--medium">Поиск гостиницы в Седоне</h2>
+          <button class="modal__close-button js-modal-close" type="button">
+            <span class="visually-hidden">Закрыть</span>
+          </button>
+        </header>
+
+        <form class="modal__form form" action="https://echo.htmlacademy.ru/" method="post">
+
+          <div class="modal__label modal__label--date">
+            <label class="modal__label-text" for="check-in-date">Дата Заезда:</label>
+            <input class="form__input modal__input modal__input--date" type="text" id="check-in-date" name="check-in-date" value="27 апреля 2020" placeholder="Выберите дату" required>
+            <p class="error-message">Мы не можем отправить вас в прошлое.</p>
+          </div>
+
+          <div class="modal__label modal__label--date">
+            <label class="modal__label-text" for="check-out-date">Дата Выезда:</label>
+            <input class="form__input modal__input modal__input--date" type="text" id="check-out-date" name="check-out-date" value="1 сентября 2023" placeholder="Выберите дату" required>
+            <p class="additional-info">На эти даты есть свободные номера. Пока есть.</p>
+          </div>
+
+          <div class="modal__label modal__label--counter">
+            <label class="modal__label-text" for="adults-count">Взрослые:</label>
+            <div class="modal__counter-controls">
+              <button type="button" class="modal__counter-button modal__counter-minus">
+                <span class="visually-hidden">Уменьшить количество гостей</span>
+              </button>
+              <input class="form__input modal__input modal__input--counter" type="number" name="adults-count" id="adults-count" value="2" min="1" max="99" required>
+              <button type="button" class="modal__counter-button modal__counter-plus">
+                <span class="visually-hidden">Увеличить количество гостей</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="modal__label modal__label--counter modal__label--children">
+            <div class="modal__label-text">
+              <label for="children-count">Дети:</label>
+              <button type="button" class="modal__children-count-info info">
+                <span class="visually-hidden">Информация о детях</span>
+                <span class="info__text">Укажите количество детей, которые будут с вами, возраст которых от 6 до 18 лет. Дети до 6 лет размещаются бесплатно.</span>
+              </button>
+            </div>
+            <div class="modal__counter-controls">
+              <button type="button" class="modal__counter-button modal__counter-minus">
+                <span class="visually-hidden">Уменьшить количество детей</span>
+              </button>
+              <input class="form__input modal__input modal__input--counter" type="number" name="children-count" id="children-count" value="2" min="0" max="99" required>
+              <button type="button" class="modal__counter-button modal__counter-plus">
+                <span class="visually-hidden">Увеличить количество детей</span>
+              </button>
+            </div>
+          </div>
+
+          <button type="submit" class="modal__form-button button button--secondary">Найти</button>
+
+        </form>
+      </div>
+    </div>
+
+    <script src="./scripts/main.js"></script>
 
   </body>
+
 </html>
